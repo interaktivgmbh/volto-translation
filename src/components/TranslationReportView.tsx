@@ -160,7 +160,7 @@ const TranslationReportView = ({
       </Segment>
 
       {links.length > 0 && (
-        <Segment className="translation-section-title">
+        <Segment secondary className="translation-section-title">
           {intl.formatMessage(messages.linksSection)}
         </Segment>
       )}
@@ -216,7 +216,7 @@ const TranslationReportView = ({
       )}
 
       {assets.length > 0 && (
-        <Segment className="translation-section-title">
+        <Segment secondary className="translation-section-title">
           {intl.formatMessage(messages.assetsSection)}
         </Segment>
       )}
@@ -263,7 +263,7 @@ const TranslationReportView = ({
       )}
 
       {metadata.length > 0 && (
-        <Segment className="translation-section-title">
+        <Segment secondary className="translation-section-title">
           {intl.formatMessage(messages.metadataSection)}
         </Segment>
       )}

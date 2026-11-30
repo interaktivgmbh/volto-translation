@@ -248,8 +248,19 @@
   color: #6d4c00;
 }
 
+/* a secondary segment for the background of the theme, not its small type */
 #page-translate .ui.segment.translation-section-title {
+  color: inherit;
+  font-size: 1rem;
   font-weight: 700;
+}
+
+/* title and hint read as one head of the section */
+#page-translate
+  .ui.segment.translation-section-title
+  + .ui.segment.translation-situation {
+  padding-top: 0;
+  border-top: 0;
 }
 
 #page-translate .translation-metadata-unmapped {

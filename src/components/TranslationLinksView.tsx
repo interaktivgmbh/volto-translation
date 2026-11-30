@@ -233,7 +233,7 @@ const TranslationLinksView = (props: TranslationLinksViewProps) => {
 
           return (
             <React.Fragment key={section.key}>
-              <Segment className="translation-section-title">
+              <Segment secondary className="translation-section-title">
                 {intl.formatMessage(messages[section.label], {
                   count: found.length,
                 })}
