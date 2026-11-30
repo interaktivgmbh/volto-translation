@@ -91,6 +91,9 @@
   the list with its heading where it holds nothing else.
 - The Translations menu of a working copy no longer links to the original;
   the hint stays. Volto's toast on a working copy already leads there.
+- The sections of the link status and of the report are easier to tell
+  apart: the title of a section has the background of its hint, the two
+  read as one head above the list.
 
 ## 1.0.0-alpha.1 (2026-10-15)
 
