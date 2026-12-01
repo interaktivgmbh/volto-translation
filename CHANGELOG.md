@@ -98,6 +98,11 @@
 - The sections of the link status and of the report are easier to tell
   apart: the title of a section has the background of its hint, the two
   read as one head above the list.
+- The Translations menu of content that cannot be translated at all, by
+  machine or by hand, shows the reason of the backend only: no entries for
+  Manage translations and Link status. That is content of a type without the
+  behavior for multilingual content (`code: not_translatable`, new in the
+  backend) and content without a language of its own.
 
 ## 1.0.0-alpha.1 (2026-10-15)
 
