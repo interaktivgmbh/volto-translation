@@ -94,6 +94,10 @@ const TranslationsMenu = (props: TranslationsMenuProps) => {
     );
   });
 
+  // content that cannot be translated at all, not even by hand: the notice
+  // of the backend stands alone, there is nothing to manage or to look up
+  const untranslatable = info?.manual_translatable === false;
+
   // the working copy actions are Volto's own, under "Manage content…" in the
   // more menu, and its toast leads back to the original
   const isWorkingCopy = Boolean(info?.is_working_copy);
@@ -159,7 +163,7 @@ const TranslationsMenu = (props: TranslationsMenuProps) => {
               </li>
             ))}
 
-          {!isWorkingCopy && isMultilingual && (
+          {!isWorkingCopy && isMultilingual && !untranslatable && (
             <li>
               <Link to={`${path}/manage-translations`} onClick={close}>
                 {intl.formatMessage(messages.manageTranslations)}
@@ -169,7 +173,7 @@ const TranslationsMenu = (props: TranslationsMenuProps) => {
           )}
 
           {/* on a working copy too: that is where a fresh translation is reviewed */}
-          {isMultilingual && (
+          {isMultilingual && !untranslatable && (
             <li>
               <Link to={`${path}/translation-links`} onClick={close}>
                 {intl.formatMessage(messages.linkStatus)}
