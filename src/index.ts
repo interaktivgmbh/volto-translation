@@ -2,6 +2,7 @@ import MachineTranslationBanner from './components/MachineTranslationBanner';
 import ApiKeyWidget from './components/controlpanel/ApiKey/ApiKeyWidget';
 import GlossaryIdsWidget from './components/controlpanel/Glossary/GlossaryIdsWidget';
 import StyleIdsWidget from './components/controlpanel/StyleRules/StyleIdsWidget';
+import StyleProfileWidget from './components/controlpanel/StyleRules/StyleProfileWidget';
 import MetadataMappingWidget from './components/controlpanel/MetadataMapping/MetadataMappingWidget';
 import MetadataSelectionWidget from './components/controlpanel/MetadataSelection/MetadataSelectionWidget';
 import TranslateMenuItem from './components/TranslateMenuItem';
@@ -41,6 +42,7 @@ const applyConfig = (config: VoltoConfig): VoltoConfig => {
   widgets.widget.translation_api_key = ApiKeyWidget;
   widgets.widget.translation_glossary_ids = GlossaryIdsWidget;
   widgets.widget.translation_style_ids = StyleIdsWidget;
+  widgets.widget.translation_style_profile = StyleProfileWidget;
 
   config.addonRoutes = [
     ...(config.addonRoutes || []),

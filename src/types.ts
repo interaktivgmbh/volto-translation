@@ -200,6 +200,26 @@ export interface StyleRulesResult {
   message?: string;
 }
 
+// one style profile of the translation service's account, with the number of
+// glossaries, style rule lists and translation memories it bundles
+export interface StyleProfile {
+  id: string;
+  name: string;
+  description?: string;
+  glossaries: number;
+  style_rules: number;
+  translation_memories: number;
+}
+
+// POST @translation-style-profiles: the account's style profiles, or why not
+export interface StyleProfilesResult {
+  ok: boolean;
+  provider?: string;
+  style_profiles?: StyleProfile[];
+  code?: string;
+  message?: string;
+}
+
 // GET @translation-connection: how the stored API key is kept, never the key
 export interface ApiKeyStatus {
   stored: boolean;

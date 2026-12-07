@@ -1345,3 +1345,73 @@ msgstr "Im Konto nicht gefunden"
 #: components/controlpanel/StyleRules/messages
 msgid "volto-translation-style-rules-other-language"
 msgstr "„{name}“ ist für {language}"
+
+#. Default: "without style profile"
+#: components/controlpanel/StyleRules/profileMessages
+msgid "volto-translation-style-profile-none"
+msgstr "ohne Stilprofil"
+
+#. Default: "With this profile, the glossary IDs and style rule IDs above are not sent."
+#: components/controlpanel/StyleRules/profileMessages
+msgid "volto-translation-style-profile-replaces"
+msgstr "Mit diesem Profil werden die Glossar-IDs und Stilregel-IDs oben nicht mitgeschickt."
+
+#. Default: "Show available style profiles"
+#: components/controlpanel/StyleRules/profileMessages
+msgid "volto-translation-style-profile-list"
+msgstr "Verfügbare Stilprofile anzeigen"
+
+#. Default: "Loading the style profiles …"
+#: components/controlpanel/StyleRules/profileMessages
+msgid "volto-translation-style-profile-loading"
+msgstr "Die Stilprofile werden geladen …"
+
+#. Default: "{count, plural, =0 {The account has no style profiles.} one {The account has one style profile.} other {The account has # style profiles.}}"
+#: components/controlpanel/StyleRules/profileMessages
+msgid "volto-translation-style-profile-count"
+msgstr "{count, plural, =0 {Das Konto hat keine Stilprofile.} one {Das Konto hat ein Stilprofil.} other {Das Konto hat # Stilprofile.}}"
+
+#. Default: "The style profiles could not be loaded: {message}"
+#: components/controlpanel/StyleRules/profileMessages
+msgid "volto-translation-style-profile-not-listed"
+msgstr "Die Stilprofile konnten nicht geladen werden: {message}"
+
+#. Default: "Name"
+#: components/controlpanel/StyleRules/profileMessages
+msgid "volto-translation-style-profile-column-name"
+msgstr "Name"
+
+#. Default: "Bundles"
+#: components/controlpanel/StyleRules/profileMessages
+msgid "volto-translation-style-profile-column-content"
+msgstr "Bündelt"
+
+#. Default: "Glossaries: {glossaries}, style rule lists: {styleRules}, translation memories: {memories}"
+#: components/controlpanel/StyleRules/profileMessages
+msgid "volto-translation-style-profile-content"
+msgstr "Glossare: {glossaries}, Stilregel-Listen: {styleRules}, Translation Memories: {memories}"
+
+#. Default: "ID"
+#: components/controlpanel/StyleRules/profileMessages
+msgid "volto-translation-style-profile-column-id"
+msgstr "ID"
+
+#. Default: "Action"
+#: components/controlpanel/StyleRules/profileMessages
+msgid "volto-translation-style-profile-column-action"
+msgstr "Aktion"
+
+#. Default: "Use"
+#: components/controlpanel/StyleRules/profileMessages
+msgid "volto-translation-style-profile-take"
+msgstr "Übernehmen"
+
+#. Default: "✓ Used"
+#: components/controlpanel/StyleRules/profileMessages
+msgid "volto-translation-style-profile-taken"
+msgstr "✓ Übernommen"
+
+#. Default: "Not found in the account"
+#: components/controlpanel/StyleRules/profileMessages
+msgid "volto-translation-style-profile-unknown"
+msgstr "Im Konto nicht gefunden"
