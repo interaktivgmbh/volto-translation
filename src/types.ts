@@ -183,6 +183,43 @@ export interface GlossariesResult {
   message?: string;
 }
 
+// one style rule list of the translation service's account
+export interface StyleRuleList {
+  id: string;
+  name: string;
+  // lower case, a language ("en") or a variant ("en-gb")
+  language: string;
+}
+
+// POST @translation-style-rules: the account's style rule lists, or why not
+export interface StyleRulesResult {
+  ok: boolean;
+  provider?: string;
+  style_rules?: StyleRuleList[];
+  code?: string;
+  message?: string;
+}
+
+// one style profile of the translation service's account, with the number of
+// glossaries, style rule lists and translation memories it bundles
+export interface StyleProfile {
+  id: string;
+  name: string;
+  description?: string;
+  glossaries: number;
+  style_rules: number;
+  translation_memories: number;
+}
+
+// POST @translation-style-profiles: the account's style profiles, or why not
+export interface StyleProfilesResult {
+  ok: boolean;
+  provider?: string;
+  style_profiles?: StyleProfile[];
+  code?: string;
+  message?: string;
+}
+
 // GET @translation-connection: how the stored API key is kept, never the key
 export interface ApiKeyStatus {
   stored: boolean;
