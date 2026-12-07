@@ -1275,3 +1275,73 @@ msgstr ""
 #: components/TranslationLinksView
 msgid "volto-translation-links-assets-hint"
 msgstr ""
+
+#. Default: "without style rules"
+#: components/controlpanel/StyleRules/messages
+msgid "volto-translation-style-rules-none"
+msgstr ""
+
+#. Default: "There is no target language to translate into."
+#: components/controlpanel/StyleRules/messages
+msgid "volto-translation-style-rules-no-targets"
+msgstr ""
+
+#. Default: "Show available style rules"
+#: components/controlpanel/StyleRules/messages
+msgid "volto-translation-style-rules-list"
+msgstr ""
+
+#. Default: "Loading the style rules …"
+#: components/controlpanel/StyleRules/messages
+msgid "volto-translation-style-rules-loading"
+msgstr ""
+
+#. Default: "{count, plural, =0 {The account has no style rule lists.} one {The account has one style rule list.} other {The account has # style rule lists.}}"
+#: components/controlpanel/StyleRules/messages
+msgid "volto-translation-style-rules-count"
+msgstr ""
+
+#. Default: "The style rules could not be loaded: {message}"
+#: components/controlpanel/StyleRules/messages
+msgid "volto-translation-style-rules-not-listed"
+msgstr ""
+
+#. Default: "Name"
+#: components/controlpanel/StyleRules/messages
+msgid "volto-translation-style-rules-column-name"
+msgstr ""
+
+#. Default: "Language"
+#: components/controlpanel/StyleRules/messages
+msgid "volto-translation-style-rules-column-language"
+msgstr ""
+
+#. Default: "ID"
+#: components/controlpanel/StyleRules/messages
+msgid "volto-translation-style-rules-column-id"
+msgstr ""
+
+#. Default: "Action"
+#: components/controlpanel/StyleRules/messages
+msgid "volto-translation-style-rules-column-action"
+msgstr ""
+
+#. Default: "Use for {language}"
+#: components/controlpanel/StyleRules/messages
+msgid "volto-translation-style-rules-take"
+msgstr ""
+
+#. Default: "✓ Used for {language}"
+#: components/controlpanel/StyleRules/messages
+msgid "volto-translation-style-rules-taken"
+msgstr ""
+
+#. Default: "Not found in the account"
+#: components/controlpanel/StyleRules/messages
+msgid "volto-translation-style-rules-unknown"
+msgstr ""
+
+#. Default: "“{name}” is for {language}"
+#: components/controlpanel/StyleRules/messages
+msgid "volto-translation-style-rules-other-language"
+msgstr ""

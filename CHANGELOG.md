@@ -99,6 +99,10 @@
   Manage translations and Link status. That is content of a type without the
   behavior for multilingual content (`code: not_translatable`, new in the
   backend) and content without a language of its own.
+- Added widget for the DeepL style rule IDs per target language in the control
+  panel; it lists the style rule lists of the account on demand
+  (`POST @translation-style-rules`) to take an ID over, and tells entered IDs
+  that are not in the account or are for another language or variant.
 
 ## 1.0.0-alpha.1 (2026-10-15)
 
