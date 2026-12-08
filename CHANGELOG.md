@@ -116,6 +116,10 @@
   every rendering, typing into a field of the control panel jumped to
   "Offered target languages". The choices of several of the control panel
   (`translation_choices`) no longer take the focus of the form.
+- Added widget for the DeepL translation memory IDs per direction in the
+  control panel; it lists the translation memories of the account on demand
+  (`POST @translation-memories`) to take an ID over, and tells entered IDs
+  that are not in the account or are for another direction.
 
 ## 1.0.0-alpha.1 (2026-10-15)
 

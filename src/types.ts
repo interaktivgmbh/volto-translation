@@ -220,6 +220,25 @@ export interface StyleProfilesResult {
   message?: string;
 }
 
+// one translation memory of the translation service's account: of one source
+// language, for one or several target languages (lower case)
+export interface TranslationMemory {
+  id: string;
+  name: string;
+  source: string;
+  targets: string[];
+  segments?: number | null;
+}
+
+// POST @translation-memories: the account's translation memories, or why not
+export interface TranslationMemoriesResult {
+  ok: boolean;
+  provider?: string;
+  translation_memories?: TranslationMemory[];
+  code?: string;
+  message?: string;
+}
+
 // GET @translation-connection: how the stored API key is kept, never the key
 export interface ApiKeyStatus {
   stored: boolean;

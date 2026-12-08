@@ -1415,3 +1415,78 @@ msgstr "✓ Übernommen"
 #: components/controlpanel/StyleRules/profileMessages
 msgid "volto-translation-style-profile-unknown"
 msgstr "Im Konto nicht gefunden"
+
+#. Default: "without translation memory"
+#: components/controlpanel/TranslationMemory/messages
+msgid "volto-translation-memory-none"
+msgstr "ohne Translation Memory"
+
+#. Default: "There is no target language to translate into."
+#: components/controlpanel/TranslationMemory/messages
+msgid "volto-translation-memory-no-directions"
+msgstr "Es gibt keine Zielsprache, in die übersetzt wird."
+
+#. Default: "Show available translation memories"
+#: components/controlpanel/TranslationMemory/messages
+msgid "volto-translation-memory-list"
+msgstr "Verfügbare Translation Memories anzeigen"
+
+#. Default: "Loading the translation memories …"
+#: components/controlpanel/TranslationMemory/messages
+msgid "volto-translation-memory-loading"
+msgstr "Die Translation Memories werden geladen …"
+
+#. Default: "{count, plural, =0 {The account has no translation memories.} one {The account has one translation memory.} other {The account has # translation memories.}}"
+#: components/controlpanel/TranslationMemory/messages
+msgid "volto-translation-memory-count"
+msgstr "{count, plural, =0 {Das Konto hat keine Translation Memories.} one {Das Konto hat ein Translation Memory.} other {Das Konto hat # Translation Memories.}}"
+
+#. Default: "The translation memories could not be loaded: {message}"
+#: components/controlpanel/TranslationMemory/messages
+msgid "volto-translation-memory-not-listed"
+msgstr "Die Translation Memories konnten nicht geladen werden: {message}"
+
+#. Default: "Name"
+#: components/controlpanel/TranslationMemory/messages
+msgid "volto-translation-memory-column-name"
+msgstr "Name"
+
+#. Default: "Direction"
+#: components/controlpanel/TranslationMemory/messages
+msgid "volto-translation-memory-column-direction"
+msgstr "Richtung"
+
+#. Default: "Segments"
+#: components/controlpanel/TranslationMemory/messages
+msgid "volto-translation-memory-column-segments"
+msgstr "Satzpaare"
+
+#. Default: "ID"
+#: components/controlpanel/TranslationMemory/messages
+msgid "volto-translation-memory-column-id"
+msgstr "ID"
+
+#. Default: "Action"
+#: components/controlpanel/TranslationMemory/messages
+msgid "volto-translation-memory-column-action"
+msgstr "Aktion"
+
+#. Default: "Use for {language}"
+#: components/controlpanel/TranslationMemory/messages
+msgid "volto-translation-memory-take"
+msgstr "Für {language} übernehmen"
+
+#. Default: "✓ Used for {language}"
+#: components/controlpanel/TranslationMemory/messages
+msgid "volto-translation-memory-taken"
+msgstr "✓ Für {language} übernommen"
+
+#. Default: "Not found in the account"
+#: components/controlpanel/TranslationMemory/messages
+msgid "volto-translation-memory-unknown"
+msgstr "Im Konto nicht gefunden"
+
+#. Default: "“{name}” is for {direction}"
+#: components/controlpanel/TranslationMemory/messages
+msgid "volto-translation-memory-other-direction"
+msgstr "„{name}“ ist für {direction}"
