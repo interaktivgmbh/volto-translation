@@ -5,6 +5,7 @@ import type {
   GlossariesResult,
   StyleProfilesResult,
   StyleRulesResult,
+  TranslationMemoriesResult,
   TranslationFieldsType,
   TranslationInfo,
   TranslationLinks,
@@ -109,6 +110,16 @@ export function fetchStyleRules(form: {
   api_url?: unknown;
 }): Promise<StyleRulesResult> {
   return getApi().post('/@translation-style-rules', { data: form });
+}
+
+// POST @translation-memories on the site root: the translation memories of
+// the account, with the settings as the form holds them, saved or not.
+export function fetchTranslationMemories(form: {
+  provider?: unknown;
+  api_key?: unknown;
+  api_url?: unknown;
+}): Promise<TranslationMemoriesResult> {
+  return getApi().post('/@translation-memories', { data: form });
 }
 
 // POST @translation-style-profiles on the site root: the style profiles of
