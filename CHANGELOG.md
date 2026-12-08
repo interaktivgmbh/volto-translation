@@ -112,6 +112,10 @@
   (`POST @translation-style-profiles`) with what each bundles, to take an ID
   over, and says that a profile takes the place of the glossary and style
   rule IDs.
+- Fix: in a project whose form gives the first field of a tab the focus on
+  every rendering, typing into a field of the control panel jumped to
+  "Offered target languages". The choices of several of the control panel
+  (`translation_choices`) no longer take the focus of the form.
 
 ## 1.0.0-alpha.1 (2026-10-15)
 
